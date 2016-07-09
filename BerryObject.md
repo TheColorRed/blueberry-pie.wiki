@@ -10,7 +10,7 @@ Finds all berry objects that match the selector string.
 
 Finds all the berry objects with the given name.
 
-#### findObjectsWithTag(tag)
+#### static findObjectsWithTag(tag)
 
 Finds all the berry objects with the given tag name.
 
