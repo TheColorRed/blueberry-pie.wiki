@@ -1,4 +1,4 @@
-#### static destroy(item, delay)
+#### static destroy(item, delay = 0)
 
 Destroys a berry object. If no delay is set, it will be destroyed instantly.
 
