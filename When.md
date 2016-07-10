@@ -7,7 +7,7 @@ When is a utility that can watch items for changes during script execution. When
 class Example extends BerryObject {
     
     awake(){
-        this.watcher = this.when('a', 0).equals('b', 100, function(){
+        this.watcher = this.when('a', 0).equals(100, function(){
             console.log('a is equal to b');
         });
     }
