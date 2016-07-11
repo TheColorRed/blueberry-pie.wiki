@@ -1,4 +1,4 @@
-Watch is a class that allows other classes can build off of to create custom unique watchers to watch objects.
+Watch is a class that extends [Watch](Watch) allows other classes can build off of to create custom unique watchers to watch objects.
 
 #### changed(watch, callback)
 
