@@ -1,5 +1,4 @@
-When is a utility that can watch items for changes during script execution. When values meet the requirements a user defined callback is executed.
-
+When is a class that extends [Watch](Watch) to compare two items, and when the value changes and meets the requirements a user defined callback is executed.
 
 ## Example
 
